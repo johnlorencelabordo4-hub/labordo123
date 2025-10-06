@@ -1,0 +1,102 @@
+body, h1, p, input, a, footer, section, div {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+
+        .header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: right;
+        }
+
+        .header input[type="button"] {
+            background-color: #555;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            margin-left: 0.5rem;
+            cursor: pointer;
+        }
+ 
+        .dashboard {
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-gap: 1rem;
+            padding: 1rem;
+        }
+
+        .dashboard-item {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            padding: 1rem;
+        }
+
+        .profile-box h1 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .profile-box p {
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .image-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .image-container img {
+            width: calc(80% - 0.10rem);
+            height: 150px;
+            padding: 0.25rem;
+            margin: 0.25rem;
+            border: 1px solid #eee;
+        }
+
+        .footer {
+            background-color: #2b66dc;
+            color: white;
+           margin-top: 100px;
+            text-align: center;
+            padding: 10px;
+            font-size: 25px;
+        }
+
+        .footer nav {
+            color: white;
+            height: 100px;
+            padding-top: 20px;
+            margin-top: 20px;
+            margin: 0.10;
+            text-decoration: none;
+        }
+        .footer nav #foter1{
+            color: #eee;
+            text-decoration: none;
+        }
+
+        @media screen and (min-width: 768px) {
+            .dashboard {
+                grid-template-columns: 1fr 1fr; 
+            }
+
+            .image-container img {
+                width: calc(25% - 0.5rem); 
+            }
+        }
+
+        @media screen and (min-width: 1200px) {
+            .dashboard {
+                grid-template-columns: repeat(3, 1fr); 
+            }
+        }
